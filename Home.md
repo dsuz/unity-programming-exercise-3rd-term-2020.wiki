@@ -1,4 +1,4 @@
-[2nd term](https://github.com/dsuz/unity-programming-exercise-2nd-term-2020/wiki) に戻る
+[第２ターム](https://github.com/dsuz/unity-programming-exercise-2nd-term-2020/wiki) に戻る
 
 - [[1st-week]] - List
 - [[2nd-week]] - シングルトンパターン
