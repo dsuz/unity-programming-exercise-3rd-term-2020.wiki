@@ -39,6 +39,16 @@ Unity/C# で使える主な非同期処理には以下のものがあります�
 
 コルーチンは使いこなすのに知識と練習が必要だが、書籍でこれを扱っているものは少なく、情報源は主にインターネット上になる。
 
+- [Object.Destroy](https://docs.unity3d.com/ja/current/ScriptReference/Object.Destroy.html)
+- Invoke
+  - [MonoBehaviour.Invoke](https://docs.unity3d.com/ja/current/ScriptReference/MonoBehaviour.Invoke.html)
+  - [MonoBehaviour.InvokeRepeating](https://docs.unity3d.com/ja/current/ScriptReference/MonoBehaviour.InvokeRepeating.html)
+- コルーチン
+  - [UnityのCoroutine（コルーチン）でできる事のメモ](http://tsubakit1.hateblo.jp/entry/2015/04/06/060608)
+  - [Unity ユーザーマニュアル - コルーチン](https://docs.unity3d.com/ja/2019.4/Manual/Coroutines.html)
+  - [qiita.com 内のコルーチンについての記事](https://qiita.com/search?sort=&q=unity+%E3%82%B3%E3%83%AB%E3%83%BC%E3%83%81%E3%83%B3)
+- async/await: 『独習 C#』"11.1.4 async 修飾子と await 演算子" ~ "11.1.6 非同期メソッドの利用例"
+
 # 課題
 
 「コルーチンを使って」「一定期間おきに」「無限に」Console にログを出す処理を書き、実行せよ。また、そのコルーチンを停止する処理を書け。コルーチンの開始・停止はシーン実行時ではなく、何らかの操作をした時にコルーチンを開始・停止すること。「何らかの操作」は「画面上のボタンを操作した時」が望ましいが、それが難しければ別の方法でも構わない。
