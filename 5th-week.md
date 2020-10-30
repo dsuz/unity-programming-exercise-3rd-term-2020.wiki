@@ -43,9 +43,9 @@
 ## 課題 3 バブルソート
 
 1. 教材内の Exercise03() から呼ばれる BubbleSort() 関数を完成させよ
-   - [String.Split()](https://docs.microsoft.com/ja-jp/dotnet/api/system.string.split) を使うとよいでしょう
 2. Exercise02() 関数に以下の処理を追加せよ
    - スペース区切り、またはカンマ区切りで複数の整数を入力させ、それを配列に格納する
+      - [String.Split()](https://docs.microsoft.com/ja-jp/dotnet/api/system.string.split) を使うとよいでしょう
    - BubbleSort() 関数を使って配列の要素をソートして結果を出力する
    - 入力されたものが整数の配列にできない場合は、その旨を出力し、再び入力を促す
    - ソートが終了して結果を出力したら、再び入力を促す
