@@ -6,3 +6,5 @@
 - [[4th-week]] - 非同期処理
 - [[5th-week]] - アルゴリズム入門
 - [[6th-week]] - 小テスト（アルゴリズム）・プログラミング演習
+
+[第４ターム](https://github.com/dsuz/unity-programming-exercise-4th-term-2020) につづく
